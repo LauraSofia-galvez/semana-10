@@ -1,0 +1,9 @@
+1. Como ciudadano quiero registrar una incidencia para reportar problemas en mi comunidad y dejar evidencia del caso.
+
+2. Como coordinador de veeduría quiero recibir una notificación en Telegram cuando se registre un nuevo reporte para darle seguimiento oportuno.
+
+3. Como miembro del equipo quiero consultar el listado de reportes para verificar su estado y evitar casos sin atender.
+
+4. Como ciudadano quiero adjuntar fotografías y la ubicación del incidente para facilitar su verificación.
+
+5. Como administrador quiero asignar cada reporte a un responsable para organizar mejor el trabajo del equipo.

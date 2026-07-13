@@ -1,0 +1,16 @@
+¿Qué 2 tareas del backlog harías primero?
+
+1. Registrar una incidencia por parte del ciudadano.
+2. Enviar una notificación en Telegram al coordinador cuando se registre un nuevo reporte.
+
+¿Por qué son las más importantes?
+
+Porque primero es necesario que los ciudadanos puedan reportar los problemas de la comunidad. Después, es importante que el coordinador sea notificado de inmediato para revisar el caso y darle seguimiento de forma oportuna.
+
+¿Qué significa para ti que una tarea esté "terminada"?
+
+Para mí, una tarea está terminada cuando:
+
+- Funciona correctamente y cumple con su objetivo.
+- Fue probada y no presenta errores.
+- Quedó registrada en Git con su respectivo commit y subida al repositorio.
